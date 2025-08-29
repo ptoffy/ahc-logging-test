@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [ ],
+            "cwd": "${workspaceFolder:async-http-client-test}",
+            "name": "Debug ahc-logging-test",
+            "program": "${workspaceFolder:async-http-client-test}/.build/debug/ahc-logging-test",
+            "preLaunchTask": "swift: Build Debug ahc-logging-test"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [ ],
+            "cwd": "${workspaceFolder:async-http-client-test}",
+            "name": "Release ahc-logging-test",
+            "program": "${workspaceFolder:async-http-client-test}/.build/release/ahc-logging-test",
+            "preLaunchTask": "swift: Build Release ahc-logging-test"
+        }
+    ]
+}
